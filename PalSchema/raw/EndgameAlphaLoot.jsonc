@@ -319,6 +319,16 @@
             // NightStone: 0% -> 100%   (already in slot 3, rate only)
             "Rate3": 100
         },
+        // Gloopie Primo
+        "BOSS_OctopusGirl_Neutral070": {
+            // vanilla: PalCrystal_Ex  100%  x2-3  (slot 1)
+            // vanilla: WorldTreeHolyWater  100%  x20-30  (slot 4)
+            // vanilla: PalItem_ToSell_03  100%  x2-3  (slot 5)
+            // PalFluid: 0% -> 100%   (already in slot 2, rate only)
+            "Rate2": 100,
+            // Meat_OctopusGirl: 0% -> 100%   (already in slot 3, rate only)
+            "Rate3": 100
+        },
         // Venusa
         "BOSS_SnakeGirl070": {
             // vanilla: PalCrystal_Ex  100%  x2-3  (slot 1)
@@ -351,21 +361,17 @@
         },
         // Skutlass Ignis
         "BOSS_SwordCutlassfish_Fire070": {
+            // left out, every slot is used by a live drop: Meat_SwordCutlassFish
             // vanilla: PalCrystal_Ex  100%  x2-3  (slot 1)
-            // vanilla: WorldTreeHolyWater  100%  x20-30  (slot 4)
-            // vanilla: PalAwakening_Material_Water  100%  x1-3  (slot 5)
-            // vanilla: WorldTreeRelic_01  50%  x1-10  (slot 6)
-            // vanilla: WorldTreeRelic_02  25%  x1-5  (slot 7)
-            // vanilla: WorldTreeRelic_03  15%  x1-3  (slot 8)
-            // vanilla: WorldTreeRelic_04  12.5%  x1-2  (slot 9)
-            // vanilla: WorldTreeRelic_05  10%  x1-1  (slot 10)
-            // FireOrgan: 0% -> 100%   (already in slot 3, rate only)
-            "Rate3": 100,
-            // Meat_SwordCutlassFish: not in the Alpha row, adding to slot 2  (100%)
-            "ItemId2": "Meat_SwordCutlassFish",
-            "Rate2": 100,
-            "min2": 1,
-            "Max2": 2
+            // vanilla: WorldTreeHolyWater  100%  x20-30  (slot 3)
+            // vanilla: PalAwakening_Material_Water  100%  x1-3  (slot 4)
+            // vanilla: WorldTreeRelic_01  50%  x1-10  (slot 5)
+            // vanilla: WorldTreeRelic_02  25%  x1-5  (slot 6)
+            // vanilla: WorldTreeRelic_03  15%  x1-3  (slot 7)
+            // vanilla: WorldTreeRelic_04  12.5%  x1-2  (slot 8)
+            // vanilla: WorldTreeRelic_05  10%  x1-1  (slot 9)
+            // FireOrgan: 0% -> 100%   (already in slot 2, rate only)
+            "Rate2": 100
         },
         // Roujay
         "BOSS_ThiefBird070": {
@@ -385,26 +391,26 @@
         // Beakon Cryst
         "BOSS_ThunderBird_Ice070": {
             // vanilla: PalCrystal_Ex  100%  x5-6  (slot 1)
-            // vanilla: WorldTreeHolyWater  100%  x20-30  (slot 4)
-            // vanilla: PalAwakening_Material_Water  100%  x1-3  (slot 5)
-            // vanilla: WorldTreeRelic_01  50%  x1-10  (slot 6)
-            // vanilla: WorldTreeRelic_02  25%  x1-5  (slot 7)
-            // vanilla: WorldTreeRelic_03  15%  x1-3  (slot 8)
-            // vanilla: WorldTreeRelic_04  12.5%  x1-2  (slot 9)
-            // vanilla: WorldTreeRelic_05  10%  x1-1  (slot 10)
+            // vanilla: WorldTreeHolyWater  100%  x20-30  (slot 3)
+            // vanilla: PalAwakening_Material_Water  100%  x1-3  (slot 4)
+            // vanilla: WorldTreeRelic_01  50%  x1-10  (slot 5)
+            // vanilla: WorldTreeRelic_02  25%  x1-5  (slot 6)
+            // vanilla: WorldTreeRelic_03  15%  x1-3  (slot 7)
+            // vanilla: WorldTreeRelic_04  12.5%  x1-2  (slot 8)
+            // vanilla: WorldTreeRelic_05  10%  x1-1  (slot 9)
             // IceOrgan: 0% -> 100%   (already in slot 2, rate only)
             "Rate2": 100
         },
         // Rayhound Cryst
         "BOSS_ThunderDog_Ice070": {
             // vanilla: PalCrystal_Ex  100%  x4-6  (slot 1)
-            // vanilla: WorldTreeHolyWater  100%  x20-30  (slot 4)
-            // vanilla: PalAwakening_Material_Water  100%  x1-3  (slot 5)
-            // vanilla: WorldTreeRelic_01  50%  x1-10  (slot 6)
-            // vanilla: WorldTreeRelic_02  25%  x1-5  (slot 7)
-            // vanilla: WorldTreeRelic_03  15%  x1-3  (slot 8)
-            // vanilla: WorldTreeRelic_04  12.5%  x1-2  (slot 9)
-            // vanilla: WorldTreeRelic_05  10%  x1-1  (slot 10)
+            // vanilla: WorldTreeHolyWater  100%  x20-30  (slot 3)
+            // vanilla: PalAwakening_Material_Water  100%  x1-3  (slot 4)
+            // vanilla: WorldTreeRelic_01  50%  x1-10  (slot 5)
+            // vanilla: WorldTreeRelic_02  25%  x1-5  (slot 6)
+            // vanilla: WorldTreeRelic_03  15%  x1-3  (slot 7)
+            // vanilla: WorldTreeRelic_04  12.5%  x1-2  (slot 8)
+            // vanilla: WorldTreeRelic_05  10%  x1-1  (slot 9)
             // IceOrgan: 0% -> 100%   (already in slot 2, rate only)
             "Rate2": 100
         },

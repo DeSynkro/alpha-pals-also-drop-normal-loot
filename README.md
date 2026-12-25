@@ -21,7 +21,7 @@
 
 ## Requirements
 
-- **PalSchema** 0.6.0 or newer.
+- **PalSchema** 0.6.73 or newer.
 - **UE4SS Experimental (Palworld)** — the Palworld-specific build.
 
 Do **not** also install UE4SS by hand if the Steam Workshop version is present.
@@ -36,15 +36,15 @@ Subscribe on Steam Workshop, then enable it in-game under
 | File | Rows | Covers |
 |------|------|--------|
 | `AlphaLootMerge.jsonc` | 319 | Ordinary Alpha Pals |
-| `EndgameAlphaLoot.jsonc` | 31 | World Tree bosses and the MimicDog ladder |
-| **Total** | **350** | |
+| `EndgameAlphaLoot.jsonc` | 32 | World Tree bosses and the MimicDog ladder |
+| **Total** | **351** | |
 
 Across both files, **669 loot entries** are switched on:
 
-- **579 are a drop chance changed on a slot the game had already filled and switched off.**
+- **580 are a drop chance changed on a slot the game had already filled and switched off.**
   These rows change one number each, because Palworld had already put the right
   item in the right slot for the normal Pal's loot and just set the chance to 0.
-- **90 are items added into empty slots,** for the Alphas whose row ran out of room
+- **89 are items added into empty slots,** for the Alphas whose row ran out of room
   before the game copied every item across.
 
 Rates are copied from the normal Pal, not raised. A 10% drop stays 10%, so an Alpha

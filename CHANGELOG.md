@@ -2,6 +2,24 @@
 
 All notable changes to Alpha Pals Also Drop Normal Loot are recorded here.
 
+## [1.2] - 2026-12-25
+
+Updated for Palworld 1.1.1 (the 1.1 "Side by Side" update and its hotfix).
+
+The game changed the drop table format. It now packs the items in each row without
+gaps and adds a separate Area block for the World Tree drops, so every slot number
+was rebuilt against the new table. Rows where the old table had a hole (for example
+an item in slot 5 with slot 4 empty) previously used the old numbering.
+
+- Regenerated all rows against the 1.1.1 game table.
+- Added Golden Chikipi (new Pal): its Alpha now also drops Chikipi Poultry.
+- Added Gloopie Primo's new level 70 row: its Alpha now also drops Gloopie Tentacle
+  and Pal Fluid.
+- Removed Astralym, the World Tree dragon, as the game no longer gives it a drop row.
+- The World Tree Area drops are left alone. They are a separate set of fields and
+  the Alpha version already carries the upgraded copies.
+- Slot 10 is still never written, so Pals Drop Dog Coins stays compatible.
+
 ## [1.1] - 2026-11-11
 
 Eight Alpha Pals were getting the drop chance but not the items.
